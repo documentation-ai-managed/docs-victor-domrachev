@@ -1,0 +1,118 @@
+---
+title: Core Features
+description: Learn about the essential tools and capabilities for managing and organizing your project documentation effectively.
+---
+
+## Overview
+
+Victor Domrachev provides powerful tools to structure, collaborate on, search, and share your project documentation. You organize content into hierarchical pages, invite team members for real-time edits, find information quickly, and export to various formats.
+
+<Columns cols={2}>
+  <Card title="Document Structuring" icon="file-text" href="#document-structuring">
+    Build intuitive hierarchies with folders and pages.
+  </Card>
+  <Card title="Project Collaboration" icon="users" href="#project-collaboration">
+    Work together with version history and comments.
+  </Card>
+  <Card title="Search and Navigation" icon="search" href="#search-navigation">
+    Find content instantly with smart search.
+  </Card>
+  <Card title="Export and Sharing" icon="share-2" href="#export-sharing">
+    Publish and distribute your docs easily.
+  </Card>
+</Columns>
+
+## Document Structuring
+
+Create a clear structure for your documentation using folders, pages, and MDX components. You start by setting up a root folder for your project, then nest subfolders for guides, APIs, and FAQs.
+
+<Steps>
+  <Step title="Create Folders" icon="folder">
+    Navigate to your workspace and add folders like `guides/` and `api/`.
+
+    ```
+    project/
+    ├── guides/
+    │   └── quickstart.mdx
+    ├── api/
+    │   └── endpoints.mdx
+    └── README.mdx
+    ```
+  </Step>
+  <Step title="Add Pages" icon="file">
+    Create new MDX pages with YAML frontmatter for metadata.
+  </Step>
+  <Step title="Use Components" icon="layout">
+    Embed components like `<Callout>` for rich content.
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+  Use consistent naming like `feature-name.mdx` to maintain order.
+</Callout>
+
+## Project Collaboration
+
+Invite team members and collaborate seamlessly. You assign roles such as editor or viewer, track changes, and resolve conflicts.
+
+<Tabs>
+  <Tab title="Invite Users" icon="user-plus">
+    Share a workspace link or add emails directly.
+
+    <CodeGroup tabs="API,CLI">
+    ```javascript
+    await api.inviteUser({
+      email: "team@company.com",
+      role: "editor"
+    });
+    ```
+    ```bash
+    victor invite --email team@company.com --role editor
+    ```
+    </CodeGroup>
+  </Tab>
+  <Tab title="Review Changes" icon="git-branch">
+    View diffs and approve merges in the editor.
+  </Tab>
+</Tabs>
+
+## Search and Navigation
+
+Locate any document quickly with full-text search and breadcrumb navigation. You type keywords to filter results across all pages and folders.
+
+| Feature | Description |
+|---------|-------------|
+| Full-Text Search | Matches titles, content, and tags |
+| Breadcrumbs | Shows hierarchy: Home > Guides > Quickstart |
+| Tags | Filter by `["api", "guide"]` labels |
+
+<Callout kind="info">
+  Index updates automatically after saves for real-time search.
+</Callout>
+
+## Export and Sharing
+
+Share your documentation publicly or export to PDF, HTML, or Markdown archives. Generate custom domains or embed previews.
+
+<Expandable title="Advanced Export Options" default-open="false">
+  Configure exports with themes and watermarks.
+
+  ```yaml
+  export:
+    format: pdf
+    theme: dark
+    watermark: "Confidential"
+  ```
+</Expandable>
+
+<Columns cols={3}>
+  <Card title="Public Links" icon="globe" href="#">
+    Share read-only views.
+  </Card>
+  <Card title="PDF Export" icon="file-text" href="#">
+    Download printable versions.
+  </Card>
+  <Card title="Embed Widget" icon="code" href="#">
+    Integrate into apps.
+  </Card>
+</Columns>

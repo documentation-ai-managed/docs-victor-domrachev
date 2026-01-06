@@ -1,0 +1,122 @@
+---
+title: Quick Start Guide
+description: Get up and running quickly by setting up your account and creating your first documentation project.
+---
+
+## Prerequisites
+
+Before you begin, ensure you have the following:
+
+<Callout kind="info">
+
+- A modern web browser (Chrome, Firefox, Safari, or Edge)
+- An email address for account verification
+- Optional: Node.js `{>=18}` for CLI usage
+
+</Callout>
+
+## Create Your Account
+
+Sign up in minutes to access Victor Domrachev's documentation platform.
+
+<Steps>
+  <Step title="Visit the Dashboard" icon="monitor">
+    Navigate to `https://dashboard.example.com` and click **Sign Up**.
+  </Step>
+  <Step title="Enter Details" icon="user">
+    Provide your email, create a strong password, and verify your account via email.
+  </Step>
+  <Step title="Complete Onboarding" icon="check-circle">
+    Select your workspace type (Personal or Team) and configure basic settings.
+  </Step>
+</Steps>
+
+## Initialize Your First Project
+
+Create a new documentation space tailored to your project.
+
+<Tabs>
+  <Tab title="Dashboard" icon="monitor">
+    <Steps>
+      <Step title="New Project" icon="plus">
+        From the dashboard, click **New Project** and enter a name like `My Docs`.
+      </Step>
+      <Step title="Set Permissions" icon="shield">
+        Choose public or private access and invite team members if needed.
+      </Step>
+    </Steps>
+  </Tab>
+  <Tab title="CLI" icon="terminal">
+    Use the CLI for automated setup:
+    ````bash
+    npx create-victor-docs my-docs
+    cd my-docs
+    npm run dev
+    ````
+  </Tab>
+</Tabs>
+
+<Callout kind="tip">
+  CLI setup generates a ready-to-edit MDX project with sample pages.
+</Callout>
+
+## Tour the Interface
+
+Explore key areas of the editor.
+
+<Columns cols={3}>
+  <Card title="Editor" icon="edit-3" href="#editor">
+    Write MDX with live preview and syntax highlighting.
+  </Card>
+  <Card title="File Tree" icon="git-branch" href="#files">
+    Manage pages, components, and assets in a intuitive sidebar.
+  </Card>
+  <Card title="Preview" icon="eye" href="#preview">
+    Real-time rendering across devices with hot reload.
+  </Card>
+</Columns>
+
+## Create Your First Document
+
+Add a new page to your project.
+
+<Steps>
+  <Step title="New Page" icon="file-plus">
+    In the file tree, right-click and select **New Page** or use `Cmd/Ctrl + N`.
+  </Step>
+  <Step title="Add Content" icon="type">
+    Paste this starter MDX:
+    <CodeGroup tabs="MDX,Bash">
+      ```mdx
+      ## Welcome
+
+      Your first document is live!
+
+      <Callout kind="success">Success!</Callout>
+      ```
+      ```bash
+      echo "## Welcome\n\nYour first document." > pages/index.mdx
+      ```
+    </CodeGroup>
+  </Step>
+  <Step title="Publish" icon="upload">
+    Click **Publish** to deploy. Share via `https://docs.example.com/my-docs`.
+  </Step>
+</Steps>
+
+## Next Steps
+
+Dive deeper into Victor Domrachev features.
+
+<Columns cols={2}>
+  <Card title="Authentication" icon="lock" href="/authentication">
+    Secure your projects with API keys and OAuth.
+  </Card>
+  <Card title="Advanced Guides" icon="book-open" href="/introduction">
+    Learn components, custom themes, and integrations.
+  </Card>
+</Columns>
+
+<Callout kind="success">
+  Congratulations! You've created your first documentation project. Explore the sidebar for more tools.
+</Callout>
